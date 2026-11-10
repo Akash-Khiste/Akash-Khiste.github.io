@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://akash-khiste.github.io"),
   title: "Akash Khiste | Senior Software Engineer",
   description:
-    "Senior Software Engineer with 8+ years of experience building enterprise-scale web applications, internal platforms, and full stack systems.",
+    "Senior Software Engineer with 8+ years taking full-stack products from zero to production at enterprise scale: platform architecture, performance engineering, and AI-native engineering.",
   authors: [{ name: "Akash Khiste" }],
   keywords: [
     "Akash Khiste",
@@ -20,11 +20,15 @@ export const metadata: Metadata = {
     "KeyLines",
     "Cytoscape.js",
     "Backend for Frontend",
+    "Microfrontends",
+    "Go",
+    "Performance Engineering",
+    "AI-Native Engineering",
   ],
   openGraph: {
     title: "Akash Khiste | Senior Software Engineer",
     description:
-      "Enterprise-scale web applications, internal platforms, full stack systems, frontend architecture, and technical delivery leadership.",
+      "Platforms other teams build on, complex systems made fast, and AI-native engineering. Senior Software Engineer, Dallas, TX.",
     url: "https://akash-khiste.github.io",
     siteName: "Akash Khiste Portfolio",
     type: "website",
@@ -33,7 +37,7 @@ export const metadata: Metadata = {
     card: "summary",
     title: "Akash Khiste | Senior Software Engineer",
     description:
-      "Enterprise web applications, internal platforms, full stack systems, and frontend architecture.",
+      "Platform architecture, performance engineering, full-stack delivery, and AI-native engineering.",
   },
 };
 

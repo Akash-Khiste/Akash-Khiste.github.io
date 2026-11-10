@@ -41,18 +41,18 @@ type Experience = {
 
 const heroCapabilities: HeroCapability[] = [
   {
-    title: "Enterprise Product Interfaces",
-    description: "Enterprise web apps · operational workflows · AI-assisted experiences",
+    title: "Platform Engineering",
+    description: "Microfrontend platforms · design systems · foundations other teams build on",
     visual: "product",
   },
   {
-    title: "Visualization Engineering",
-    description: "Graph UI · topology maps · dashboards · clinical visualizations",
+    title: "Visualization & Performance",
+    description: "Graph UI at scale · Web Workers · clinical visualizations",
     visual: "visualization",
   },
   {
-    title: "Business-Aligned Delivery",
-    description: "Reusable platforms · workflow automation · team enablement",
+    title: "AI-Native Engineering",
+    description: "Agent interfaces · MCP tooling · custom Claude skills",
     visual: "delivery",
   },
 ];
@@ -61,49 +61,49 @@ const capabilities: Capability[] = [
   {
     title: "Frontend Architecture",
     description:
-      "Scalable React and TypeScript interfaces for complex, data-heavy enterprise workflows.",
-    pill: "Enterprise UI",
-    stack: "React · Next.js · TypeScript · Microfrontends · Accessibility · Design Systems",
+      "Microfrontend platforms, design systems, and React and TypeScript interfaces for complex, data-heavy enterprise workflows.",
+    pill: "Platform UI",
+    stack: "React · Next.js · TypeScript · Microfrontends · Module Federation · Design Systems · Accessibility",
     tone: "green",
   },
   {
     title: "Graph & Data Visualization",
     description:
-      "Visual systems for topology exploration, dependency mapping, clinical review, and investigation workflows.",
+      "Visual systems for dependency mapping, incident investigation, and clinically accurate patient data.",
     pill: "Graph Systems",
-    stack: "KeyLines · Cytoscape.js · D3.js · Chart.js · Graph UI · Clinical Visualization",
+    stack: "KeyLines · Cytoscape.js · D3.js · Chart.js · Three.js · Clinical Visualization",
     tone: "blue",
   },
   {
     title: "Performance & Real-Time Systems",
     description:
-      "Optimized interfaces for large datasets, telemetry, real-time updates, and critical operations.",
+      "Interfaces that stay fast on very large datasets by moving expensive computation off the critical path.",
     pill: "Performance",
-    stack: "Web Workers · GPU Rendering · WebRTC · Telemetry · Large-Scale UI",
+    stack: "Web Workers · Streaming Pipelines · GPU Rendering · WebRTC · Telemetry",
     tone: "rose",
   },
   {
     title: "Backend & API Development",
     description:
-      "BFF layers, service contracts, and APIs connecting product experiences to enterprise systems.",
+      "BFF layers, REST and GraphQL APIs, and backend services connecting product experiences to enterprise systems.",
     pill: "Backend APIs",
-    stack: "Go · Node.js · Java · REST APIs · GraphQL · BFF Architecture",
+    stack: "Go · Java · Spring Boot · Python · Node.js · REST APIs · GraphQL · AWS",
     tone: "amber",
   },
   {
-    title: "Production Engineering & Reliability",
+    title: "Production Engineering & Quality",
     description:
-      "Production-ready systems supported by testing, CI/CD, operational tooling, and reliable delivery practices.",
+      "Production-ready systems backed by engineering standards, end-to-end testing, CI/CD, and operational tooling.",
     pill: "Reliability",
-    stack: "AWS · Docker · CI/CD · Jest · React Testing Library · Operational Tooling",
+    stack: "Playwright · Jest · React Testing Library · Kubernetes · Docker · CI/CD",
     tone: "slate",
   },
   {
-    title: "AI-Assisted Engineering",
+    title: "AI-Native Engineering",
     description:
-      "Using AI tools to accelerate development, improve code quality, and streamline engineering workflows.",
-    pill: "AI Workflow",
-    stack: "AI Coding Tools · Prompting · Code Review · Refactoring · Documentation · Workflow Automation",
+      "Agent interfaces, MCP tooling, and custom Claude skills that make engineering teams faster.",
+    pill: "AI Native",
+    stack: "Claude · Custom Skills · MCP · Agent Interfaces · PR Review Agent · Harness Standards",
     tone: "violet",
   },
 ];
@@ -115,83 +115,116 @@ const experiences: Experience[] = [
     location: "Dallas, TX",
     period: "Jan 2023 - Present",
     summary:
-      "Own frontend architecture and platform delivery for internal enterprise systems across topology visualization, incident operations, recoverability, and configuration-driven workflows.",
+      "Frontend architecture and platform engineering for internal enterprise systems: a microfrontend platform, dependency-graph exploration, incident operations, AI-assisted triage, and configuration-driven workflows.",
     achievements: [
       {
-        category: "Leadership Impact",
-        title: "Led cross-functional platform delivery",
-        description:
-          "Led frontend, backend, and platform work across topology visualization, recoverability, and configuration-driven workflows.",
-        proof: "Partnered with backend engineers · Led a 4-engineer form-builder team · 50+ reusable components",
-        tone: "leadership",
-      },
-      {
         category: "Technical Impact",
-        title: "Scaled graph visibility for enterprise complexity",
+        title: "Made enterprise-scale graphs fast",
         description:
-          "Built graph workflows for dependency traversal, incident overlays, telemetry inspection, and blast-radius analysis at large scale.",
-        proof: "20k+ nodes and edges · Sub-240ms rendering target · Web Workers + GPU rendering",
+          "Moved graph processing to Web Workers with a streaming parser and incremental merge pipeline.",
+        proof: "20k+ nodes · Under 240ms · Web Workers",
         tone: "technical",
       },
       {
-        category: "Business Impact",
-        title: "Reduced operational friction through self-service tooling",
+        category: "Product Impact",
+        title: "Built platforms other teams build on",
         description:
-          "Unified restart, rollback, scaling, pod operations, Kafka management, and failover workflows into one operational experience.",
-        proof: "5+ operational tools consolidated · Supported critical incident workflows",
+          "A microfrontend platform and a dependency-graph explorer adopted across teams and by leadership.",
+        proof: "7 teams on Wish AI · 6 more on topology",
+        tone: "product",
+      },
+      {
+        category: "Business Impact",
+        title: "Cut operational friction with self-service tooling",
+        description:
+          "Consolidated incident tools into one console and replaced code changes with self-service form authoring.",
+        proof: "5+ tools consolidated · Hours to minutes",
         tone: "business",
       },
       {
-        category: "Product Impact",
-        title: "Turned topology into a reusable platform capability",
+        category: "Leadership Impact",
+        title: "Raised the engineering bar",
         description:
-          "Designed reusable graph microfrontend capabilities so internal teams could embed dependency exploration without rebuilding it.",
-        proof: "5 internal teams enabled · Reusable topology microfrontend",
-        tone: "product",
+          "Authored frontend standards adopted across repositories and led a team building the shared component foundation.",
+        proof: "Standards in 6 repos · 80+ WCAG components",
+        tone: "leadership",
       },
     ],
     projects: [
       {
-        title: "Application Topology Platform",
+        title: "Wish AI Platform",
         description:
-          "Enterprise graph experience for exploring applications, services, dependencies, incidents, anomalies, telemetry, and operational health.",
-        impact: "20k+ nodes and edges · Sub-240ms rendering target",
+          "Microfrontend platform for incident triage and recovery with multi-tenant theming, adopted by 7 teams that onboard their own applications onto it.",
+        impact: "7 teams · 40% faster onboarding",
         bullets: [
-          "Built advanced graph workflows including traversal, drill-down views, combo grouping, dependency search, incident overlays, and blast-radius analysis.",
-          "Optimized large-scale graph rendering using Web Workers and GPU-accelerated rendering.",
+          "Architected the platform's microfrontend and multi-tenant theming foundation.",
+          "Built a Claude skill that automates onboarding onto the platform, cutting onboarding time by 40%.",
         ],
-        stack: "React · TypeScript · KeyLines · Cytoscape.js · Web Workers",
+        stack: "React · TypeScript · Microfrontends · Module Federation · Claude",
       },
       {
-        title: "Incident Operations & Recoverability Platform",
+        title: "Dependency-Graph Explorer",
         description:
-          "Unified operational interface for restart, rollback, scaling, pod operations, Kafka management, and regional failover workflows.",
-        impact: "5+ tools consolidated · 50+ reusable WCAG components",
+          "Enterprise graph experience over 1M+ services for exploring dependencies, incidents, anomalies, telemetry, and operational health.",
+        impact: "20k+ nodes · Under 240ms · 6 more teams + leadership",
         bullets: [
-          "Led frontend development for critical incident and recoverability workflows.",
-          "Built tested, accessible components for production operations.",
+          "Moved graph processing to Web Workers with a streaming parser and incremental merge pipeline.",
+          "Built traversal, dependency search, incident overlays, and blast-radius analysis; chose the stack through a formal evaluation.",
         ],
-        stack: "React · TypeScript · Next.js · Jest · React Testing Library · WCAG",
+        stack: "React · TypeScript · KeyLines · Cytoscape.js · Web Workers · Go BFF",
       },
       {
         title: "Config-Driven Form Builder",
         description:
-          "Internal platform for drag-and-drop form creation, approvals, automated publishing, and rollback.",
-        impact: "Led 4 engineers · Reduced update cycles from hours to minutes",
+          "Internal platform for drag-and-drop form creation, approvals, automated publishing, and version rollback.",
+        impact: "Hours to minutes · Concept to production",
         bullets: [
-          "Led a 4-engineer team replacing code-based form updates with configurable creation and publishing workflows.",
-          "Supported approval flows and rollback capabilities for safer internal workflow changes.",
+          "Replaced code-based form changes with self-service authoring for any input type.",
+          "Powers form updates for an app used by Walmart store associates nationwide; the team grew to 4.",
         ],
-        stack: "React · TypeScript · GraphQL · Config-Driven UI",
+        stack: "React · TypeScript · GraphQL · MongoDB",
+      },
+      {
+        title: "Incident Operations & Recoverability",
+        description:
+          "Self-service console for restart, rollback, Kubernetes scaling, Kafka management, and regional failover.",
+        impact: "5+ tools consolidated",
+        bullets: [
+          "One console on-call engineers use during production incidents.",
+          "Holiday Scaling and Environment Segmentation for Black Friday and Cyber Monday traffic.",
+        ],
+        stack: "React · TypeScript · Next.js · Kubernetes · Kafka",
+      },
+      {
+        title: "AI-Powered SRE Triage Agent",
+        description:
+          "Interface that turns autonomous agent output into actionable incident workflows.",
+        impact: "Human-in-the-loop remediation",
+        bullets: [
+          "Reasoning traces, root-cause findings, severity signals, and remediation recommendations.",
+          "Human-in-the-loop approvals for self-healing actions.",
+        ],
+        stack: "React · TypeScript · AI Agents",
+      },
+      {
+        title: "Engineering Standards & Components",
+        description:
+          "Shared frontend foundation and engineering standards across the platform teams.",
+        impact: "6 repositories · 80+ WCAG components",
+        bullets: [
+          "Authored TypeScript, testing, performance, and accessibility standards adopted by every REO platform team.",
+          "Led a 3-engineer team building 80+ components with unit, component, and Playwright coverage.",
+        ],
+        stack: "React · TypeScript · Jest · React Testing Library · Playwright · WCAG",
       },
     ],
     supportingWork: [
-      "Go BFF Layer",
-      "Reusable Topology Microfrontend",
-      "Operational Readiness",
+      "Go BFF APIs",
+      "PR Review Agent",
+      "MCP Tooling",
       "Environment Governance",
-      "Service Metadata",
-      "Metrics APIs",
+      "Code & Design Reviews",
+      "Mentoring & Interview Panel",
     ],
   },
   {
@@ -200,69 +233,70 @@ const experiences: Experience[] = [
     location: "Baltimore, MD",
     period: "Aug 2020 - Dec 2022",
     summary:
-      "Led product engineering for decentralized clinical trial and remote patient monitoring software across patient onboarding, Provider workflows, clinical visualization, and video consultation.",
+      "First engineer at a healthcare startup. Built its decentralized clinical trial and remote patient monitoring platform from concept to production, and was promoted to Lead as the team grew to 4.",
     achievements: [
       {
-        category: "Leadership Impact",
-        title: "Led healthcare product engineering from concept to production",
-        description:
-          "Led a 4-engineer team across planning, delivery, maintenance, stakeholder priorities, and regulated healthcare requirements.",
-        proof: "Led a 4-engineer team · Product planning · Sprint execution · Quarterly delivery",
-        tone: "leadership",
-      },
-      {
         category: "Technical Impact",
-        title: "Built clinical data experiences for complex patient signals",
+        title: "Built clinically accurate data experiences",
         description:
-          "Delivered provider-facing visualizations for ECG, respiratory trends, HRV, and patient vitals used in remote monitoring workflows.",
-        proof: "12+ patient vitals · ECG · respiratory trends · D3.js + Chart.js",
+          "Provider-facing ECG, heart rate variability, and vital-sign visualizations, plus backend services on AWS.",
+        proof: "ECG · HRV · 12+ vitals",
         tone: "technical",
       },
       {
-        category: "Business Impact",
-        title: "Supported funding and regulatory readiness",
+        category: "Product Impact",
+        title: "Shipped into real clinical use",
         description:
-          "Contributed technical documentation for healthcare product development, grant support, and regulated medical-device workflows.",
-        proof: "$1.5M+ NSF funding supported · FDA + CE documentation support",
+          "Patient onboarding and EMR integration for a health-system clinical trial, plus in-platform video visits.",
+        proof: "~150 Duke trial patients · WebRTC visits",
+        tone: "product",
+      },
+      {
+        category: "Business Impact",
+        title: "Helped secure funding and regulatory readiness",
+        description:
+          "Wrote the technical sections of NSF grant proposals and supported FDA and CE mark documentation.",
+        proof: "$1.5M+ NSF funding · FDA + CE docs",
         tone: "business",
       },
       {
-        category: "Product Impact",
-        title: "Shipped healthcare workflows into real clinical usage",
+        category: "Leadership Impact",
+        title: "Grew from first engineer to Lead",
         description:
-          "Supported patient onboarding, provider reviews, health-data access, and video consultation workflows for clinical-trial use cases.",
-        proof: "~150 Duke clinical trial patients · WebRTC consultation · Provider workflows",
-        tone: "product",
+          "Promoted to Lead as the team grew to 4, leading architecture and code reviews.",
+        proof: "First engineer · Team of 4",
+        tone: "leadership",
       },
     ],
     projects: [
       {
         title: "Clinical Trial & Remote Patient Monitoring Platform",
         description:
-          "Decentralized clinical trial and remote monitoring platform supporting patient onboarding, provider reviews, and clinical workflows.",
+          "Decentralized clinical trial and remote monitoring platform for patient onboarding, provider reviews, and clinical workflows.",
         bullets: [
-          "Architected, built, and maintained the platform from concept through production delivery.",
-          "Delivered patient onboarding workflows and provider access to patient health data.",
+          "Built the HIPAA-compliant platform from concept through production as the first engineer.",
+          "Delivered patient onboarding and EMR integration for a Duke Health System trial of ~150 patients.",
+          "Built backend services and REST APIs in Java (Spring Boot) and Python on AWS (Lambda, API Gateway, Cognito, RDS).",
         ],
-        stack: "React · TypeScript · Healthcare Workflows · EMR Integration",
+        stack: "React · TypeScript · Java · Spring Boot · Python · AWS",
       },
       {
         title: "Clinical Data Visualization",
         description:
-          "Provider-facing visualization workflows for ECG data, respiratory trends, heart rate variability, and patient vital signs.",
+          "Provider-facing visualizations of ECG data, respiratory trends, heart rate variability, and patient vital signs.",
         bullets: [
-          "Built clinical visualization workflows for provider reviews and remote monitoring analysis.",
-          "Displayed ECG, respiratory trends, HRV, and more than 12 patient vital signs.",
+          "Rendered clinically accurate ECG waveforms that physicians could read directly.",
+          "Displayed respiratory trends, HRV, and more than 12 patient vital signs.",
         ],
-        stack: "React · TypeScript · Chart.js · D3.js · Three.js",
+        stack: "React · TypeScript · D3.js · Chart.js · Three.js",
       },
       {
         title: "In-Platform Video Consultation",
         description:
           "Real-time patient-provider communication inside the remote monitoring platform.",
         bullets: [
-          "Developed WebRTC video consultation capabilities directly inside the product experience.",
-          "Reduced reliance on external video tools for patient-provider communication.",
+          "Developed WebRTC video consultation directly inside the product.",
+          "Replaced external video tools for patient-provider calls.",
         ],
         stack: "WebRTC · React · TypeScript · Real-Time Communication",
       },
@@ -274,63 +308,77 @@ const experiences: Experience[] = [
     location: "Pune, India",
     period: "Jun 2015 - Dec 2017",
     summary:
-      "Developed full stack web applications and lightweight learning systems for responsive, offline-friendly, resource-constrained environments.",
+      "Built School in a Box, an offline-first learning platform for classrooms without internet or dedicated infrastructure, plus full-stack web applications.",
     achievements: [
       {
-        category: "Leadership Impact",
-        title: "Partnered across product and UX delivery",
-        description:
-          "Worked with product and UX teams to deliver responsive full stack applications across web, mobile, and desktop users.",
-        proof: "Product collaboration · UX alignment · Responsive delivery",
-        tone: "leadership",
-      },
-      {
         category: "Technical Impact",
-        title: "Built full stack systems across constrained environments",
+        title: "Engineered for constrained hardware",
         description:
-          "Developed Java, Spring MVC, Angular, REST API, and SQL-backed applications for varied device and classroom contexts.",
-        proof: "Java · Spring MVC · Angular · REST APIs · SQL",
+          "OS-level, memory, and application optimization for Raspberry Pi hardware.",
+        proof: "Under 1GB RAM · 40% faster",
         tone: "technical",
       },
       {
-        category: "Business Impact",
-        title: "Improved classroom technology performance",
+        category: "Product Impact",
+        title: "Brought virtual classrooms offline",
         description:
-          "Optimized lightweight LMS software for Raspberry Pi deployments in low-resource environments with unreliable connectivity.",
-        proof: "40% performance improvement · Under 1GB memory target",
+          "A Raspberry Pi that hosts a full virtual classroom without internet or dedicated infrastructure.",
+        proof: "School in a Box · Offline-first",
+        tone: "product",
+      },
+      {
+        category: "Business Impact",
+        title: "Deployed across schools",
+        description:
+          "Delivered learning to resource-constrained classrooms at scale.",
+        proof: "100+ classrooms",
         tone: "business",
       },
       {
-        category: "Product Impact",
-        title: "Supported offline-friendly learning experiences",
+        category: "Leadership Impact",
+        title: "Partnered across product and UX",
         description:
-          "Helped deliver LMS capabilities for assessments, content access, and classroom workflows across resource-constrained schools.",
-        proof: "100+ classrooms supported · Offline-friendly LMS workflows",
-        tone: "product",
+          "Worked with product and UX teams to deliver responsive full-stack applications.",
+        proof: "Product · UX · Full stack",
+        tone: "leadership",
       },
     ],
     projects: [
       {
-        title: "Cross-Platform Full Stack Web Applications",
+        title: "School in a Box",
         description:
-          "Responsive web applications across web, mobile, and desktop users with backend APIs and relational data stores.",
+          "Offline-first learning platform on Raspberry Pi that hosts a virtual classroom without internet or dedicated infrastructure.",
+        impact: "100+ classrooms · 40% faster",
         bullets: [
-          "Developed full stack applications using Java, Spring MVC, AngularJS, Angular 4, REST APIs, and relational databases.",
-          "Collaborated with UX and product teams to deliver responsive user interfaces.",
-        ],
-        stack: "Java · Spring MVC · AngularJS · Angular 4 · REST APIs · SQL",
-      },
-      {
-        title: "Raspberry Pi Learning Management System",
-        description:
-          "Lightweight LMS deployed on Raspberry Pi hardware for classrooms with limited infrastructure and unreliable connectivity.",
-        bullets: [
-          "Designed and deployed LMS software for hardware with less than 1GB RAM.",
-          "Improved performance through OS-level, memory, and application optimization.",
+          "Designed and deployed the platform for hardware with under 1GB RAM.",
+          "Improved performance 40% through OS-level, memory, and application optimization.",
         ],
         stack: "Java · Angular · Raspberry Pi · Performance Optimization · Offline Systems",
       },
+      {
+        title: "Cross-Platform Full Stack Web Applications",
+        description:
+          "Responsive web applications for web, mobile, and desktop users with backend APIs and relational data stores.",
+        bullets: [
+          "Built full-stack applications with Java, Spring MVC, AngularJS, Angular 4, and REST APIs.",
+          "Built multilingual learning modules from one codebase across mobile, web, and desktop.",
+        ],
+        stack: "Java · Spring MVC · AngularJS · Angular 4 · REST APIs · SQL",
+      },
     ],
+  },
+];
+
+const education = [
+  {
+    degree: "M.S. in Computer Science · GPA 3.9",
+    school: "University of North Carolina at Charlotte",
+    period: "2018 - 2020",
+  },
+  {
+    degree: "B.E. in Computer Engineering · GPA 4.0",
+    school: "University of Pune, India",
+    period: "2012 - 2016",
   },
 ];
 
@@ -362,7 +410,7 @@ export default function PortfolioPage() {
               </a>
             ))}
             <a
-              href="Akash_Khiste_Final_Resume.pdf"
+              href="Akash_Khiste_Resume.pdf"
               target="_blank"
               rel="noreferrer"
               className="rounded-full bg-[#151515] px-4 py-2 text-[#f8f3e7] transition hover:bg-[#2f3b36]"
@@ -386,16 +434,15 @@ export default function PortfolioPage() {
 
             <div className="max-w-[680px] lg:max-w-[460px]">
               <p className="text-lg leading-[1.7] text-[#45423d]">
-                I&apos;m a Senior Software Engineer with 8+ years of experience building and
-                maintaining enterprise-scale web applications, internal platforms, and full stack
-                systems. Proven ability to lead engineering teams, own technical design and
-                delivery, improve system performance, and partner with product, design, platform,
-                and business stakeholders to deliver reliable, scalable software aligned with
-                business goals.
+                I&apos;m a Senior Software Engineer with 8+ years of full-stack experience taking
+                products from zero to production at enterprise scale. I design platforms that
+                become the foundation for other teams&apos; products, make complex systems fast by
+                moving expensive computation off the critical path, and build the agent tooling,
+                engineering standards, and AI-native practices teams adopt.
               </p>
               <div className="mx-auto mt-8 flex w-fit min-w-[276px] max-w-full flex-wrap items-center justify-center gap-2 rounded-[24px] border border-white/70 bg-[#e9edf8]/70 p-2 shadow-[0_18px_50px_rgba(45,58,90,0.10)] backdrop-blur">
                 <a
-                  href="Akash_Khiste_Final_Resume.pdf"
+                  href="Akash_Khiste_Resume.pdf"
                   target="_blank"
                   rel="noreferrer"
                   aria-label="Resume"
@@ -467,11 +514,26 @@ export default function PortfolioPage() {
           <SectionHeader
             eyebrow="Experience"
             title="Selected experience building enterprise platforms."
-            description="A role-based view of the systems I have owned across platform tooling, graph visualization, healthcare workflows, and production operations."
+            description="Platforms, graph systems, healthcare products, and production tooling I have built, from a startup's first engineer to enterprise scale."
           />
           <div className="mt-12 space-y-10">
             {experiences.map((experience) => (
               <ExperienceSection key={experience.company} experience={experience} />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section id="education" className="scroll-mt-24 border-t border-[#151515]/10 px-5 pt-14 sm:px-8 sm:pt-20 lg:px-10">
+        <div className="mx-auto max-w-7xl">
+          <p className="text-sm font-semibold uppercase tracking-[0.18em] text-[#2b6758]">Education</p>
+          <div className="mt-6 grid gap-5 md:grid-cols-2">
+            {education.map((item) => (
+              <article key={item.degree} className="rounded-[24px] border border-[#14181e]/[0.08] bg-white/[0.86] p-6 shadow-[0_14px_40px_rgba(20,24,30,0.04)]">
+                <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#2b6758]">{item.period}</p>
+                <h3 className="mt-3 text-xl font-semibold leading-tight text-[#151515]">{item.degree}</h3>
+                <p className="mt-2 text-sm text-[#55524c]">{item.school}</p>
+              </article>
             ))}
           </div>
         </div>
@@ -487,12 +549,11 @@ export default function PortfolioPage() {
               Contact
               </p>
               <h2 className="mt-4 max-w-[900px] text-[clamp(2rem,5vw,4.5rem)] font-bold leading-[1.05] tracking-[-0.04em]">
-                Open to engineering roles where complex systems need clearer product experiences.
+                Open to Senior and Staff Software Engineer roles.
               </h2>
               <p className="mt-6 max-w-[720px] text-base leading-[1.7] text-[#d8d0c0] sm:text-lg">
-                I am interested in roles that combine frontend architecture, full stack platform
-                delivery, performance engineering, technical leadership, and business-aligned product
-                execution.
+                Dallas, TX or remote. Especially roles that combine platform architecture,
+                performance engineering, full-stack delivery, and AI-native engineering.
               </p>
               <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
                 <a className="inline-flex min-h-12 items-center justify-center rounded-[14px] bg-[#f3c969] px-5 py-3 text-sm font-semibold text-[#151515] shadow-[0_14px_34px_rgba(243,201,105,0.20)] transition hover:-translate-y-0.5 hover:bg-[#ffd977]" href="mailto:akashkhiste25@gmail.com">
